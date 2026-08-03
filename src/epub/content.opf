@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0 rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/edward-payson-roe/driven-back-to-eden</dc:identifier>
 		<dc:date>2025-10-14T20:28:30Z</dc:date>
@@ -44,12 +44,12 @@
 		<meta property="term" refines="#subject-4">sh2008103523</meta>
 		<meta property="schema:genre">Children’s</meta>
 		<meta property="schema:genre">Fiction</meta>
-		<dc:description id="description">A family leaves their crowded New York City flat to find health, happiness, and wholesome work in the countryside.</dc:description>
-		<meta id="long-description" property="se:long-description" refines="#description">
+		<dc:abstract>A family leaves their crowded New York City flat to find health, happiness, and wholesome work in the countryside.</dc:abstract>
+		<dc:description>
 			&lt;p&gt;First serialized in the popular children’s magazine &lt;i&gt;St. Nicholas&lt;/i&gt;, &lt;i&gt;Driven Back to Eden&lt;/i&gt; is a classic of the 19th-century “back-to-the-land” genre. In the preface, author &lt;a href="https://standardebooks.org/ebooks/edward-payson-roe"&gt;Edward Payson Roe&lt;/a&gt; explains that he intended to write a realistic story that could serve as a practical and encouraging guide for families wishing to escape urban tenements for a healthier, more wholesome life in the country.&lt;/p&gt;
 			&lt;p&gt;For Robert Durham, a bookkeeper earning a modest salary, life in his crowded New York City flat has become an unsolvable problem. He sees his wife growing nervous and weary, his frail daughter Mousie fading in the city air, and his other children being drawn into the street’s unhealthy influences. After the events of a particular evening confirm his fears, he makes a momentous decision: the family must abandon the city and learn to make their living from the soil, despite their inexperience.&lt;/p&gt;
 			&lt;p&gt;The novel blends a heartwarming family adventure with detailed instructions on the challenges and rewards of small-scale farming, from planting the first crops to managing difficult neighbors.&lt;/p&gt;
-		</meta>
+		</dc:description>
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/5269</dc:source>
 		<dc:source>https://archive.org/details/drivenbacktoeden00roee</dc:source>
