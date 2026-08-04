@@ -44,7 +44,7 @@
 		<meta property="term" refines="#subject-4">sh2008103523</meta>
 		<meta property="schema:genre">Children’s</meta>
 		<meta property="schema:genre">Fiction</meta>
-		<dc:abstract>A family leaves their crowded New York City flat to find health, happiness, and wholesome work in the countryside.</dc:abstract>
+		<meta property="schema:abstract">A family leaves their crowded New York City flat to find health, happiness, and wholesome work in the countryside.</meta>
 		<dc:description>
 			&lt;p&gt;First serialized in the popular children’s magazine &lt;i&gt;St. Nicholas&lt;/i&gt;, &lt;i&gt;Driven Back to Eden&lt;/i&gt; is a classic of the 19th-century “back-to-the-land” genre. In the preface, author &lt;a href="https://standardebooks.org/ebooks/edward-payson-roe"&gt;Edward Payson Roe&lt;/a&gt; explains that he intended to write a realistic story that could serve as a practical and encouraging guide for families wishing to escape urban tenements for a healthier, more wholesome life in the country.&lt;/p&gt;
 			&lt;p&gt;For Robert Durham, a bookkeeper earning a modest salary, life in his crowded New York City flat has become an unsolvable problem. He sees his wife growing nervous and weary, his frail daughter Mousie fading in the city air, and his other children being drawn into the street’s unhealthy influences. After the events of a particular evening confirm his fears, he makes a momentous decision: the family must abandon the city and learn to make their living from the soil, despite their inexperience.&lt;/p&gt;
